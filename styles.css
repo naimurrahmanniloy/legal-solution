@@ -25,7 +25,10 @@ body {
   border-radius: 6px;
   cursor: pointer;
 }
-
+.btn:hover {
+  background-color: #a3753f;
+  transition: all 0.5s ease-in-out;
+}
 /* header section starts here  */
 
 .navbar {
@@ -56,6 +59,7 @@ ul > li > a {
   background-image: url(./images/banner.png);
   background-position: center;
   background-repeat: no-repeat;
+  background-color: rgba(0, 0, 0, 0.4);
   height: 550px;
   margin-top: 59px;
 }
