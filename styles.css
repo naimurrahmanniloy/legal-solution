@@ -91,3 +91,7 @@ ul > li > a {
   font-size: 16px;
   color: #e7e7e7;
 }
+/* area section starts here  */
+.area-section {
+  margin-top: 120px;
+}
