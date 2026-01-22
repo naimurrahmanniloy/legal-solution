@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  font-weight: 100, 200, 300, 400, 500, 600, 700;
+  font-style: normal;
+}
+/* Shared styles  */
+.max-width {
+  max-width: 1170px;
+  margin: 0 auto;
+}
+.btn {
+  padding: 18px 30px;
+  font-size: 1rem;
+  background-color: #b68c5a;
+  color: white;
+  border: none;
+  outline: none;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* header section starts here  */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 20px;
+}
+ul {
+  display: flex;
+  gap: 20px;
+}
+ul > li {
+  list-style: none;
+}
+ul > li > a {
+  text-decoration: none;
+  color: #707070;
+  font-size: 16px;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.right-side {
+  margin-left: 5px;
+}
+.main-header {
+  background-image: url(./images/banner.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 550px;
+  margin-top: 59px;
+}
+.header-content {
+  text-align: center;
+  padding-top: 100px;
+}
+.header-content > h1 {
+  font-size: 3.6rem;
+  color: white;
+}
+.header-content > p {
+  font-size: 18px;
+  color: #e7e7e7;
+  margin-top: 23px;
+}
+.header-input {
+  margin-top: 32px;
+}
+.header-input > input {
+  padding: 18px 20px;
+  width: 400px;
+  border: none;
+  outline: none;
+  border-radius: 6px;
+  margin-right: 24px;
+}
+.header-input > input::placeholder {
+  font-size: 16px;
+  color: #e7e7e7;
+}
