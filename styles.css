@@ -140,3 +140,13 @@ ul > li > a {
   margin-top: 120px;
   text-align: center;
 }
+.client-banner {
+  background-image: url(./images/banner.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 550px;
+}
+.client-content {
+  width: 70%;
+  margin: auto auto;
+}
